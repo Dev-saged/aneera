@@ -4,8 +4,8 @@
 
 <!-- repomap:auto:start (tools/repomap.py — لا تعدّل يدوياً) -->
 ## Code index (auto)
-> 48 ملفاً · 3446 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
-> الأكبر: RecordsScreen.kt 241 · RegisterScreen.kt 216 · ArchiveScreen.kt 205 · Repository.kt 185 · RegisterViewModel.kt 156 · XlsxWriter.kt 155 · AniraApp.kt 147 · RepositoryTest.kt 146
+> 48 ملفاً · 3451 سطراً. للتفاصيل: Grep باسم الرمز ثم Read بنطاق أسطر، لا تقرأ الملفات الكبيرة كاملة.
+> الأكبر: RecordsScreen.kt 241 · RegisterScreen.kt 216 · ArchiveScreen.kt 205 · Repository.kt 185 · RegisterViewModel.kt 156 · XlsxWriter.kt 155 · repomap.py 151 · AniraApp.kt 147
 
 ### ./
 - README.md (35)
@@ -75,6 +75,6 @@
 ### app/src/test/java/ps/anira/aid/ui/register/
 - RegisterViewModelTest.kt (93): RegisterViewModelTest
 ### tools/
-- repomap.py (146): files, symbols, build, main
+- repomap.py (151): files, symbols, build, main
 - ui_audit.py (107): kt_files, audit, top, render, main
 <!-- repomap:auto:end -->
